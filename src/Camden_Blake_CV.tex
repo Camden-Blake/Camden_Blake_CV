@@ -1,0 +1,148 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xurl}
+
+\setlist[itemize]{topsep=0pt, partopsep=0pt, leftmargin=20pt, itemsep=0pt, parsep=0pt}
+\setlist[enumerate]{topsep=0pt, partopsep=0pt, leftmargin=20pt, itemsep=0pt, parsep=0pt}
+
+\newcommand{\header}[2][.4pt]{%
+\color{BrickRed}
+  \noindent\makebox[\textwidth]{%
+    \sbox0{#2}%
+    \dimen0=.5\dimexpr\ht0+#1\relax
+    \dimen2=-.5\dimexpr\ht0-#1\relax
+    \leaders\hrule height \dimen0 depth \dimen2\hfill
+    \quad #2\quad
+    \leaders\hrule height \dimen0 depth \dimen2\hfill
+  }
+  \color{black}
+}
+
+\newcommand{\subhead}[2]{%
+  \vspace{0.3em}\noindent\textbf{#1}\hfill#2\par\vspace{0.2em}}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Camden Blake}}\\[0.2em]
+    Phone: (304) 516-1162 \quad
+    Email: \href{mailto:wvcamdenblake@gmail.com}{wvcamdenblake@gmail.com}\\
+\end{center}
+
+\header{Professional Summary}
+    Nuclear Engineering PhD Candidate specializing in the development of high-fidelity Monte Carlo simulations and member of the Nuclear Computing and MulitPhysics (NuCoMP) research group.
+    Expert in the handling and formulation of thermal neutron scattering data through On-The-Fly (OTF) sampling routines, evidenced by the creation of the open-source C++ code \href{https://github.com/NuCoMP-RPI/MAVOR}{MAVOR} and subsequent implementation into \href{https://github.com/Camden-Blake/openmc-thermal-otf}{Monte Carlo codes}.
+    Proven capability and experience in management and usage of high-performance computing (HPC) clusters.
+
+\header{Education}
+    \subhead{Rensselaer Polytechnic Institute, Troy, NY}{}
+    \begin{itemize}
+        \item \textbf{Ph.D. Candidate, Nuclear Engineering} \hfill Aug 2020 - Present
+            \begin{itemize}
+                \item Thesis: \emph{MAVOR: An Open-Source Code for Generating On-the-Fly Thermal Scattering Data for Monte Carlo Transport}
+                \item GPA: 3.81/4.00 (Dean's List)
+                \item Honors: Alpha Nu Sigma, NEUP Fellow (2021-2024), NRC Fellow (2024-Present)
+            \end{itemize}
+        \item \textbf{B.S., Nuclear Engineering} \hfill Aug 2016 - May 2020
+            \begin{itemize}
+                \item Minor: Science, Technology, and Society
+                \item GPA: 3.76/4.00 (Dean's List)
+                \item Honors: Alpha Nu Sigma, Leadership Scholarship, Liberty League All-Academic (track \& field)
+            \end{itemize}
+    \end{itemize}
+
+\header{Thesis Research}
+    My research addresses the limitations of temperature-dependent thermal neutron scattering libraries by developing \href{https://github.com/NuCoMP-RPI/MAVOR}{MAVOR}, an open-source C++ code for generating fully continuous $S(\alpha,\beta|T)$ sampling data.
+    Through implementing regression-based coefficient storage, this work eliminates the need for massive discrete temperature grids, significantly reducing memory overhead while maintaining accuracy.
+    These sampling routines have been successfully implemented into MCNP6.3 and \href{https://github.com/Camden-Blake/openmc-thermal-otf}{OpenMC}, with ongoing verification against the ENDF/B-VIII.0 thermal scattering library.
+
+\header{Technical Skills}
+    \centering
+    \begin{tabular}{c||c|c}
+        Type & Proficient & Familiar \\ \hline \hline
+        Languages & Python, C++, LaTeX & Fortran, C \\
+        Simulation Tools & MCNP, OpenMC & MOOSE, BISON \\
+        Systems/Infrastructure & Linux, SLURM, OMP, Cluster Admin, Git & MPI \\
+    \end{tabular}
+
+\header{Experiences}
+    \subhead{NRC Fellow - Rensselaer Polytechnic Institute}{Aug 2024 - Present}
+
+    \subhead{NEUP Fellow - Rensselaer Polytechnic Institute}{Aug 2021 - Aug 2024}
+
+    \subhead{Cluster Administrator - RPI NuCoMP}{Jun 2022 - Present}
+    \begin{itemize}
+        \item Maintaining 32-node and 6-node clusters, deploying software and tooling, and overseeing power on/off cycles.
+        \item Providing user support for cluster usage and software as well as administering cluster usage and access.
+    \end{itemize}
+
+    \subhead{Senior Reactor Operator - RPI Reactor Critical Facility}{Aug 2022 - Nov 2024}
+    \begin{itemize}
+        \item Operated a zero-power open pool research reactor.
+        \item Maintained reactor systems, performed pre-startup checks, and trained new operators.
+    \end{itemize}
+
+    \subhead{Nuclear Youth Summer Program - Republic of Korea}{21st Aug 2023 - 1st Sep 2023}
+    \begin{itemize}
+        \item Hosted by KEPCO International Nuclear Graduate School.
+        \item Comprised of lectures on Korean nuclear technology, technical tours to nuclear facilities, and Korean cultural tours.
+    \end{itemize}
+
+    \subhead{Visiting Student - Los Alamos National Laboratory}{May 2023 - Aug 2023}
+    \begin{itemize}
+        \item Worked with XCP-3/XCP-5 teams to further my thesis.
+    \end{itemize}
+
+    \subhead{Summer Intern - Nuclear Regulatory Commission (Remote)}{May 2020 - Jul 2020}
+    \begin{itemize}
+        \item Developed and populated an Excel database for the regulatory tracking of historic and future radioactive effluents from NRC Region 3 plants.
+    \end{itemize}
+
+    \subhead{Summer Intern - Savannah River Nuclear Solutions}{May 2019 - Jul 2019}
+    \begin{itemize}
+        \item Conducted a stochastic chemistry study of the H-Canyon separations process~[\ref{SRNS_report}].
+    \end{itemize}
+
+\header{Publications}
+    \subhead{Primary Author}{}
+    \begin{enumerate}
+        \item (Accepted, Pending Publication) \textbf{Blake, C.}, Belanger, H., \& Ji, W. (2026). MAVOR, a tool to create fully continuous, linearized, temperature on-the-fly thermal neutron sampling distributions. Nuclear Science and Engineering. \url{https://doi.org/10.1080/00295639.2026.2631341}
+        \item \textbf{Blake, C. E.}, \& Ji, W. (2025). Linearized thermal incoherent inelastic neutron scattering sampling distributions in the direct $S(\alpha,\beta)$ method. M\&C 2025, 1445. \url{https://doi.org/10.13182/MC25-47486}
+        \item \textbf{Blake, C. E.}, \& Ji, W. (2023). Adaptation of temperature dependent thermal neutron libraries for fast on-the-fly Monte Carlo sampling at arbitrary temperatures. M\&C 2023-The International Conference on Mathematics and Computational Methods Applied to Nuclear Science and Engineering.
+        \item \label{SRNS_report}\textbf{Blake, C.}, \& Stover, T. (2020). A parametric study of uranium sensitivity in an aqueous separations simulation. Data, Analysis and Operations in Nuclear Criticality Safety-l, 444. \url{https://dx.doi.org/10.13182/T122-31899}
+    \end{enumerate}
+
+    \subhead{Secondary Author}{}
+    \begin{enumerate}
+        \item Kowal, P. J., \textbf{Blake, C. E.}, Dominesey, K. A., \& Ji, W. (2022). A programmatic metamodel-driven modeling paradigm for MCNP. PHYSOR 2022, 2985. \url{https://doi.org/10.13182/PHYSOR22-37876}
+        \item Kowal, P. J., \textbf{Blake, C. E.}, McPherson, J. A., \& Ji, W. (2022). Monte Carlo modeling unification via a metamodel-driven approach. Advances in Reactor Design Methods. \url{https://doi.org/10.13182/T127-39897}
+    \end{enumerate}
+
+\header{Projects}
+    \subhead{MAVOR - A Tool for Continuous, On-The-Fly Thermal Neutron Scattering Data}{ }
+    \begin{itemize}
+        \item Developed a C++ tool for generating fully continuous, linearized, temperature OTF thermal neutron scattering distributions.
+        \item Released as open-source (\href{https://github.com/NuCoMP-RPI/MAVOR}{GitHub Link})
+    \end{itemize}
+
+    \subhead{OTF OpenMC}{ }
+    \begin{itemize}
+        \item OTF implementation of thermal scattering routines for data generated by MAVOR.
+        \item Released as open-source (\href{https://github.com/Camden-Blake/openmc-thermal-otf}{GitHub Link})
+    \end{itemize}
+
+\header{Leadership \& Service}
+    \subhead{Chair, MANE Student Advisory Council}{Aug 2024 - Dec 2025}
+    \begin{itemize}
+        \item Facilitated communication between the Mechanical, Aerospace, and Nuclear Engineering (MANE) Department Head and the student body.
+        \item Actively participated in faculty hiring decisions by conducting interviews and attending teaching demonstrations.
+        \item Provided student insight to the MANE Strategic Action Committee guiding the department.
+    \end{itemize}
+
+    \subhead{Member, American Nuclear Society}{Sep 2016 - Present}
+
+\end{document}
